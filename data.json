@@ -1,0 +1,107 @@
+{
+  "hotList": {
+    "btc_inr": {
+      "pair": "BTC/INR",
+      "symbol": "BTC",
+      "icon": "₿",
+      "price": 9407092.82,
+      "high24h": 9756227.28,
+      "low24h": 9407091.88,
+      "change24h": -2.78,
+      "volume24h": 239686473.22
+    },
+    "eth_inr": {
+      "pair": "ETH/INR",
+      "symbol": "ETH",
+      "icon": "Ξ",
+      "price": 305390.69,
+      "high24h": 324831.33,
+      "low24h": 305205.89,
+      "change24h": -3.80,
+      "volume24h": 98583999.28
+    },
+    "xrp_inr": {
+      "pair": "XRP/INR",
+      "symbol": "XRP",
+      "icon": "✕",
+      "price": 207.445,
+      "high24h": 225.485,
+      "low24h": 207.416,
+      "change24h": -2.14,
+      "volume24h": 277347375.155
+    },
+    "bnb_inr": {
+      "pair": "BNB/INR",
+      "symbol": "BNB",
+      "icon": "🔸",
+      "price": 86831.43,
+      "high24h": 90461.96,
+      "low24h": 86575.70,
+      "change24h": -3.28,
+      "volume24h": 83615576.76
+    },
+    "sol_inr": {
+      "pair": "SOL/INR",
+      "symbol": "SOL",
+      "icon": "◎",
+      "price": 14473.62,
+      "high24h": 15303.32,
+      "low24h": 14466.15,
+      "change24h": -3.00,
+      "volume24h": 86639462.79
+    }
+  },
+  "newList": {
+    "bdx_inr": {
+      "pair": "BDX/INR",
+      "symbol": "BDX",
+      "icon": "⬢",
+      "price": 7.8795,
+      "high24h": 7.8795,
+      "low24h": 7.5643,
+      "change24h": 2.91,
+      "volume24h": 112084471.8754
+    },
+    "usdt_inr": {
+      "pair": "USDT/INR",
+      "symbol": "USDT",
+      "icon": "₮",
+      "price": 93.33,
+      "high24h": 93.376,
+      "low24h": 93.282,
+      "change24h": -0.01,
+      "volume24h": 91743791.498
+    },
+    "ltc_inr": {
+      "pair": "LTC/INR",
+      "symbol": "LTC",
+      "icon": "Ł",
+      "price": 8007.71,
+      "high24h": 8396.90,
+      "low24h": 8006.78,
+      "change24h": -2.35,
+      "volume24h": 71819753.79
+    },
+    "doge_inr": {
+      "pair": "DOGE/INR",
+      "symbol": "DOGE",
+      "icon": "Ð",
+      "price": 14.7732057,
+      "high24h": 15.7597038,
+      "low24h": 14.7704058,
+      "change24h": -5.30,
+      "volume24h": 34141044.4513892
+    },
+    "xno_inr": {
+      "pair": "XNO/INR",
+      "symbol": "XNO",
+      "icon": "⚡",
+      "price": 82.41,
+      "high24h": 102.47,
+      "low24h": 72.42,
+      "change24h": 12.63,
+      "volume24h": 23758479.10
+    }
+  }
+}
+
